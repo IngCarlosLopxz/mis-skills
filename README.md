@@ -1,6 +1,6 @@
 # Mis Skills
 
-Colección de 57 skills personalizadas.
+Colección de 58 skills personalizadas.
 
 ## Skills incluidas
 
@@ -52,6 +52,7 @@ Colección de 57 skills personalizadas.
 - `react-performance/`
 - `redis-patterns/`
 - `security-and-hardening/`
+- `shannon/`
 - `shipping-and-launch/`
 - `source-driven-development/`
 - `spec-driven-development/`
