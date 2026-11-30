@@ -1,39 +1,63 @@
 # Mis Skills
 
-Colección de 33 skills personalizadas.
+Colección de 57 skills personalizadas.
 
 ## Skills incluidas
 
 - `api-and-interface-design/`
+- `backend-patterns/`
 - `browser-testing-with-devtools/`
 - `ci-cd-and-automation/`
 - `code-review-and-quality/`
 - `code-simplification/`
 - `constraint-driven-development/`
 - `context-engineering/`
+- `database-migrations/`
 - `debugging-and-error-recovery/`
 - `deprecation-and-migration/`
+- `docker-patterns/`
 - `documentation-and-adrs/`
 - `doubt-driven-development/`
+- `error-handling/`
+- `fastapi-patterns/`
+- `frontend-a11y/`
 - `frontend-design/`
 - `frontend-ui-engineering/`
 - `git-workflow-and-versioning/`
 - `graphify/`
 - `headroom/`
+- `hexagonal-architecture/`
 - `idea-refine/`
 - `incremental-implementation/`
 - `interview-me/`
+- `laravel-patterns/`
+- `laravel-security/`
+- `laravel-tdd/`
+- `mcp-server-patterns/`
 - `mempalace/`
+- `nestjs-patterns/`
+- `nextjs-turbopack/`
 - `observability-and-instrumentation/`
 - `omniroute/`
 - `performance-optimization/`
 - `planning-and-task-breakdown/`
 - `playwright/`
 - `ponytail/`
+- `postgres-patterns/`
 - `pre-launch-security-checklist/`
+- `prisma-patterns/`
+- `python-patterns/`
+- `python-testing/`
+- `react-patterns/`
+- `react-performance/`
+- `redis-patterns/`
 - `security-and-hardening/`
 - `shipping-and-launch/`
 - `source-driven-development/`
 - `spec-driven-development/`
 - `test-driven-development/`
+- `typescript-patterns/`
 - `using-agent-skills/`
+- `verification-loop/`
+- `vite-patterns/`
+- `vue-patterns/`
