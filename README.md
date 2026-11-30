@@ -1,6 +1,6 @@
 # Mis Skills
 
-Colección de 60 skills personalizadas.
+Colección de 61 skills personalizadas.
 
 ## Skills incluidas
 
@@ -54,6 +54,7 @@ Colección de 60 skills personalizadas.
 - `redis-patterns/`
 - `reverse-api-engineer/`
 - `security-and-hardening/`
+- `security-audit/`
 - `shannon/`
 - `shipping-and-launch/`
 - `source-driven-development/`
