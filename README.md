@@ -1,6 +1,6 @@
 # Mis Skills
 
-Colección de 59 skills personalizadas.
+Colección de 60 skills personalizadas.
 
 ## Skills incluidas
 
@@ -12,6 +12,7 @@ Colección de 59 skills personalizadas.
 - `code-simplification/`
 - `constraint-driven-development/`
 - `context-engineering/`
+- `council/`
 - `database-migrations/`
 - `debugging-and-error-recovery/`
 - `deprecation-and-migration/`
