@@ -1,6 +1,6 @@
 # Mis Skills
 
-Colección de 32 skills personalizadas.
+Colección de 33 skills personalizadas.
 
 ## Skills incluidas
 
@@ -30,6 +30,7 @@ Colección de 32 skills personalizadas.
 - `planning-and-task-breakdown/`
 - `playwright/`
 - `ponytail/`
+- `pre-launch-security-checklist/`
 - `security-and-hardening/`
 - `shipping-and-launch/`
 - `source-driven-development/`
